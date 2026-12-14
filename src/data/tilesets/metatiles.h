@@ -407,4 +407,7 @@ const u16 gMetatileAttributes_PokemonLeague[] = INCBIN_U16("data/tilesets/second
 const u16 gMetatiles_HallOfFame[] = INCBIN_U16("data/tilesets/secondary/hall_of_fame_frlg/metatiles.bin");
 const u16 gMetatileAttributes_HallOfFame[] = INCBIN_U16("data/tilesets/secondary/hall_of_fame_frlg/metatile_attributes.bin");
 
+const u16 gMetatiles_PorytilesManaged_OverworldGeneral[] = INCBIN_U16("data/tilesets/primary/overworld_general/porytiles_bin/metatiles.bin");
+const u16 gMetatileAttributes_PorytilesManaged_OverworldGeneral[] = INCBIN_U16("data/tilesets/primary/overworld_general/porytiles_bin/metatile_attributes.bin");
+
 #endif // IS_FRLG

@@ -1541,3 +1541,14 @@ const struct Tileset gTileset_HallOfFame =
 };
 
 #endif // IS_FRLG
+
+const struct Tileset gTileset_OverworldGeneral =
+{
+    .isCompressed = TRUE,
+    .isSecondary = FALSE,
+    .tiles = gTilesetTiles_PorytilesManaged_OverworldGeneral,
+    .palettes = gTilesetPalettes_PorytilesManaged_OverworldGeneral,
+    .metatiles = gMetatiles_PorytilesManaged_OverworldGeneral,
+    .metatileAttributes = gMetatileAttributes_PorytilesManaged_OverworldGeneral,
+    .callback = InitTilesetAnim_PorytilesManaged_OverworldGeneral,
+};
