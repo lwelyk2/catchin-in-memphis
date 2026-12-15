@@ -1552,3 +1552,14 @@ const struct Tileset gTileset_OverworldGeneral =
     .metatileAttributes = gMetatileAttributes_PorytilesManaged_OverworldGeneral,
     .callback = InitTilesetAnim_PorytilesManaged_OverworldGeneral,
 };
+
+const struct Tileset gTileset_BuildingGeneral =
+{
+    .isCompressed = TRUE,
+    .isSecondary = FALSE,
+    .tiles = gTilesetTiles_PorytilesManaged_BuildingGeneral,
+    .palettes = gTilesetPalettes_PorytilesManaged_BuildingGeneral,
+    .metatiles = gMetatiles_PorytilesManaged_BuildingGeneral,
+    .metatileAttributes = gMetatileAttributes_PorytilesManaged_BuildingGeneral,
+    .callback = InitTilesetAnim_PorytilesManaged_BuildingGeneral,
+};
